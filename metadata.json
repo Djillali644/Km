@@ -1,0 +1,6 @@
+{
+  "name": "KHITER STORE",
+  "description": "Universal digital library with millions of books, Arabic and global catalog, rich e-reader, audiobooks, community shelves, and reading tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
